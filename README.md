@@ -4,9 +4,11 @@ Site utilisateur GitHub Pages du compte **HoussenMoshine** :
 https://houssenmoshine.github.io/
 
 Portfolio / page vitrine centralisée des projets de développement de
-Houssen Moshine : projet principal mis en avant (CyberPlume), tous les
-dépôts personnels du compte, sites associés (Multipolaris, Rêve en Islam),
-chaîne YouTube, page de soutien et contact WhatsApp.
+Houssen Moshine, axée sur le développement IA et le vibe coding (écriture,
+musique, images) ainsi que la création de contenu (montage, visuels) :
+projet principal mis en avant (CyberPlume), tous les dépôts personnels du
+compte, le site Multipolaris, la chaîne YouTube, la page de soutien et le
+contact WhatsApp.
 
 Chaque projet garde son propre dépôt ; quand un projet est publié sur
 GitHub Pages, il est servi à `https://houssenmoshine.github.io/<nom-du-projet>/`
