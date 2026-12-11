@@ -23,6 +23,7 @@ Publication classique GitHub Pages depuis la racine du dépôt (branche
 
 ## État
 
-- 11/12/2026 : création du dossier local et de la page d'accueil.
-  Reste à créer le dépôt distant `HoussenMoshine/houssenmoshine.github.io`
-  puis `git push` (voir l'historique de la conversation de mise en place).
+- 11/12/2026 : création du dossier local, de la page d'accueil, du dépôt
+  distant `HoussenMoshine/houssenmoshine.github.io` (créé manuellement sur
+  github.com) et premier `git push`. Site en ligne sur
+  https://houssenmoshine.github.io/ (vérifié le même jour).
