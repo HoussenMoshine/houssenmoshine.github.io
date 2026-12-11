@@ -3,100 +3,217 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Houssen Moshine — projets</title>
-<meta name="description" content="Page centrale des projets de développement et expérimentations de Houssen Moshine.">
-<style>
-  :root { color-scheme: light dark; }
-  * { box-sizing: border-box; }
-  body {
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    line-height: 1.55; margin: 0 auto; max-width: 52rem;
-    padding: 2.5rem 1.25rem 3rem;
-  }
-  h1 { font-size: 1.9rem; margin: 0 0 .35rem; }
-  .intro { opacity: .8; margin: 0 0 2rem; }
-  h2 { font-size: 1.15rem; margin: 2rem 0 .8rem; }
-  .grille { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
-  .carte {
-    border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
-    border-radius: .6rem; padding: 1rem 1.1rem;
-  }
-  .carte h3 { margin: 0 0 .4rem; font-size: 1.02rem; }
-  .carte p { margin: 0 0 .7rem; font-size: .92rem; opacity: .85; }
-  .carte a { font-size: .92rem; }
-  .badge {
-    display: inline-block; font-size: .72rem; font-weight: 600;
-    border: 1px solid currentColor; border-radius: 1rem; padding: .05rem .55rem;
-    vertical-align: middle; opacity: .75;
-  }
-  footer { margin-top: 3rem; font-size: .88rem; opacity: .7; }
-  footer a { color: inherit; }
-</style>
+<title>Houssen Moshine — Développeur & créateur de contenu | Portfolio</title>
+<meta name="description" content="Portfolio de Houssen Moshine, développeur francophone basé à Madagascar : CyberPlume (full-stack), outils vidéo, IA locale, chaîne YouTube et ressources.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="images/houssen-portrait-pro.jpeg" type="image/jpeg">
 </head>
 <body>
 
-<header>
-  <h1>Houssen Moshine</h1>
-  <p class="intro">Projets de développement et expérimentations — ingénieur francophone basé à Madagascar.</p>
+<header class="barre">
+  <a class="barre-nom" href="#accueil">Houssen&nbsp;Moshine</a>
+  <nav aria-label="Navigation principale">
+    <a href="#projet-principal">Projet principal</a>
+    <a href="#projets">Projets</a>
+    <a href="#ecosysteme">Sites &amp; YouTube</a>
+    <a href="#soutien">Soutien</a>
+    <a href="#contact" class="barre-cta">Contact</a>
+  </nav>
 </header>
 
 <main>
-  <h2>Projets web</h2>
-  <div class="grille">
 
-    <!--
-      AJOUTER UN PROJET : copier un bloc .carte ci-dessous et adapter.
-      - Projet publié sur GitHub Pages (site de projet) : lien relatif vers /<nom-du-depot>/
-      - Projet sans page web : lien vers https://github.com/HoussenMoshine/<nom-du-depot>
-    -->
+  <!-- ============ HÉROS ============ -->
+  <section class="heros" id="accueil">
+    <img class="heros-photo" src="images/houssen-portrait-pro.jpeg"
+         alt="Portrait professionnel de Houssen Moshine" width="998" height="768">
+    <div class="heros-texte">
+      <p class="surtitre">Développeur · Créateur de contenu · Madagascar</p>
+      <h1>Houssen Moshine</h1>
+      <p class="heros-accroche">
+        Je construis des outils logiciels légers, locaux et respectueux de la vie privée,
+        au service de la création de contenu : écriture assistée par IA, montage vidéo
+        automatisé, téléprompteur et ressources pour ma chaîne YouTube.
+      </p>
+      <div class="heros-actions">
+        <a class="btn btn-principal" href="#projets">Découvrir mes projets</a>
+        <a class="btn btn-disclet" href="https://wa.me/261341854716" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-disclet" href="#soutien">Me soutenir</a>
+      </div>
+      <p class="heros-liens">
+        <a href="https://github.com/HoussenMoshine" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.youtube.com/@HoussenMoshinaly" target="_blank" rel="noopener">YouTube — Houssen Moshinaly</a>
+      </p>
+    </div>
+  </section>
 
-    <article class="carte">
-      <h3>CanIRunLLM <span class="badge">en planification</span></h3>
-      <p>Page web qui détecte la configuration du PC du visiteur et affiche les IA
-         locales compatibles avec sa machine.</p>
-      <!-- Quand le site de projet sera publié, remplacer ce texte par :
-           <a href="/canirun-llm/">Ouvrir l'outil</a> -->
-      <p>Bientôt disponible ici.</p>
+  <!-- ============ PROJET PRINCIPAL ============ -->
+  <section id="projet-principal" class="section">
+    <p class="surtitre">Projet principal</p>
+    <h2>CyberPlume</h2>
+    <article class="carte-principale">
+      <div>
+        <h3>Assistant d'écriture local, full-stack</h3>
+        <p>
+          Application mono-utilisateur d'aide à l'écriture : un éditeur de texte riche
+          pour écrire projets et chapitres, assisté par des modèles d'IA configurables
+          (génération, idées de scènes, personnages, résumé, analyse de style).
+          Tout tourne sur votre machine : textes, base de données et clés API restent chez vous.
+        </p>
+        <ul class="liste-points">
+          <li>Éditeur riche <strong>TipTap / Vuetify</strong>, sauvegarde automatique, thèmes clair et sombre</li>
+          <li>Backend <strong>FastAPI</strong> (Python) et base <strong>SQLite</strong> locale</li>
+          <li>Modèles d'IA configurables pour la génération et l'analyse de style</li>
+          <li>Fonctionnement 100&nbsp;% local (<code>127.0.0.1</code>), aucune donnée envoyée à un tiers</li>
+        </ul>
+        <p class="etiquettes">
+          <span>Full-stack</span><span>FastAPI</span><span>Vue&nbsp;3</span>
+          <span>SQLite</span><span>IA locale</span>
+        </p>
+        <p><a class="btn btn-principal" href="https://github.com/HoussenMoshine/cyberplume" target="_blank" rel="noopener">Voir le dépôt GitHub</a></p>
+      </div>
     </article>
+  </section>
 
-  </div>
+  <!-- ============ TOUS LES PROJETS ============ -->
+  <section id="projets" class="section">
+    <p class="surtitre">GitHub — github.com/HoussenMoshine</p>
+    <h2>Tous mes projets</h2>
+    <div class="grille">
 
-  <h2>Autres projets (code source)</h2>
-  <div class="grille">
-    <article class="carte">
-      <h3>CyberPlume</h3>
-      <p>Assistant d'écriture local et mono-utilisateur, assisté par des modèles d'IA configurables.</p>
-      <a href="https://github.com/HoussenMoshine/cyberplume">Voir le dépôt</a>
-    </article>
+      <article class="carte">
+        <h3>Promptux</h3>
+        <p>Téléprompteur minimaliste pour Linux : une fenêtre flottante affiche votre script
+           au-dessus de la webcam, défile pendant que vous parlez et s'arrête quand vous vous
+           taisez. Défilement automatique, éditeur et explorateur intégrés, ~44&nbsp;Mo de RAM,
+           aucun réseau.</p>
+        <p class="etiquettes"><span>Python</span><span>GTK3</span><span>Linux</span></p>
+        <a href="https://github.com/HoussenMoshine/promptux" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
 
-    <article class="carte">
-      <h3>Promptux</h3>
-      <p>Prompteur léger pour l'enregistrement vidéo.</p>
-      <a href="https://github.com/HoussenMoshine/promptux">Voir le dépôt</a>
-    </article>
+      <article class="carte">
+        <h3>suppression-silences</h3>
+        <p>Coupe automatiquement les silences d'une vidéo avec ffmpeg, sans désynchroniser
+           le son. Pensé pour la création de contenu et le montage sous Kdenlive.</p>
+        <p class="etiquettes"><span>Python</span><span>ffmpeg</span><span>Vidéo</span></p>
+        <a href="https://github.com/HoussenMoshine/suppression-silences" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
 
-    <article class="carte">
-      <h3>kdesub-to-titles</h3>
-      <p>Convertit un fichier de sous-titres SRT en clips de titres animés Kdenlive synchronisés.</p>
-      <a href="https://github.com/HoussenMoshine/kdesub-to-titles">Voir le dépôt</a>
-    </article>
+      <article class="carte">
+        <h3>kdesub-to-titles</h3>
+        <p>Convertit un fichier de sous-titres SRT en une série de clips de titres Kdenlive
+           animés et synchronisés — titres pop-up mot par mot pour vidéos courtes, dans votre
+           propre design.</p>
+        <p class="etiquettes"><span>Bash</span><span>Kdenlive</span><span>SRT</span></p>
+        <a href="https://github.com/HoussenMoshine/kdesub-to-titles" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
 
-    <article class="carte">
-      <h3>suppression-silences</h3>
-      <p>Coupe automatiquement les silences d'une vidéo, sans désynchroniser le son.</p>
-      <a href="https://github.com/HoussenMoshine/suppression-silences">Voir le dépôt</a>
-    </article>
+      <article class="carte">
+        <h3>BenchAI</h3>
+        <p>Plateforme de benchmarking d'IA : classement des modèles selon différents
+           critères (code, raisonnement…), graphiques interactifs, historique des
+           benchmarks et export des données.</p>
+        <p class="etiquettes"><span>JavaScript</span><span>IA</span><span>Visualisation</span></p>
+        <a href="https://github.com/HoussenMoshine/benchai" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
 
-    <article class="carte">
-      <h3>projets-youtube</h3>
-      <p>Code source et ressources des projets de la chaîne YouTube Houssen Moshinaly.</p>
-      <a href="https://github.com/HoussenMoshine/projets-youtube">Voir le dépôt</a>
-    </article>
-  </div>
+      <article class="carte">
+        <h3>projets-youtube</h3>
+        <p>Le dépôt des projets de la chaîne YouTube Houssen Moshinaly : code source,
+           configurations et ressources des vidéos, pour reproduire les projets chez soi
+           et expérimenter.</p>
+        <p class="etiquettes"><span>YouTube</span><span>Ressources</span><span>Tutoriels</span></p>
+        <a href="https://github.com/HoussenMoshine/projets-youtube" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
+
+      <article class="carte">
+        <h3>builder-blueprint-buildcraft <span class="badge">★ 15</span></h3>
+        <p>Collection de blueprints pour le Builder de Buildcraft 6.x : des structures de
+           base prêtes à construire dans Minecraft, partageables avec la communauté.</p>
+        <p class="etiquettes"><span>Minecraft</span><span>Buildcraft</span></p>
+        <a href="https://github.com/HoussenMoshine/builder-blueprint-buildcraft" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
+
+      <article class="carte">
+        <h3>hugo-theme-maniacgeek</h3>
+        <p>Thème Hugo minimaliste, rapide et responsive : grille légère à la place de
+           Bootstrap, pleine largeur sans sidebar, CSS minifié — des pages qui visent
+           le 100/100 en PageSpeed.</p>
+        <p class="etiquettes"><span>Hugo</span><span>Thème</span><span>Performance</span></p>
+        <a href="https://github.com/HoussenMoshine/hugo-theme-maniacgeek" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </article>
+
+      <article class="carte carte-bientot">
+        <h3>CanIRunLLM <span class="badge">en planification</span></h3>
+        <p>Page web qui détecte la configuration du PC du visiteur (CPU, mémoire, GPU,
+           disque) et affiche les IA locales compatibles avec sa machine.</p>
+        <p class="etiquettes"><span>Web</span><span>IA locale</span><span>Statique</span></p>
+        <p class="lien-desactive">Bientôt disponible ici.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ ÉCOSYSTÈME ============ -->
+  <section id="ecosysteme" class="section">
+    <p class="surtitre">Au-delà du code</p>
+    <h2>Sites &amp; chaîne YouTube</h2>
+    <div class="grille">
+
+      <article class="carte">
+        <h3>YouTube — Houssen Moshinaly</h3>
+        <p>Tutoriels et expérimentations autour du développement, de l'IA locale et de la
+           création de contenu sur des machines modestes.</p>
+        <a href="https://www.youtube.com/@HoussenMoshinaly" target="_blank" rel="noopener">Ouvrir la chaîne →</a>
+      </article>
+
+      <article class="carte">
+        <h3>Multipolaris</h3>
+        <p>Site d'analyse et de réflexion géopolitique, hébergé sur GitHub Pages.</p>
+        <a href="https://multipolaris.github.io/" target="_blank" rel="noopener">Visiter le site →</a>
+      </article>
+
+      <article class="carte">
+        <h3>Rêve en Islam</h3>
+        <p>Site consacré à l'interprétation des rêves en Islam : articles, ressources
+           et outils pour les visiteurs.</p>
+        <a href="https://reve-islam.github.io/" target="_blank" rel="noopener">Visiter le site →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="soutien" class="section">
+    <div class="encadre soutien">
+      <h2>Soutenir mon travail</h2>
+      <p>
+        Si mes projets, mes vidéos ou mes outils vous sont utiles, vous pouvez me
+        soutenir financièrement. La page dédiée explique comment faire.
+      </p>
+      <a class="btn btn-principal" href="https://multipolaris.github.io/houssen.html" target="_blank" rel="noopener">Page de soutien</a>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="encadre contact">
+      <h2>Me contacter</h2>
+      <p>Pour une question, une collaboration ou un retour sur un projet, le plus simple est WhatsApp :</p>
+      <p>
+        <a class="btn btn-principal" href="https://wa.me/261341854716" target="_blank" rel="noopener">WhatsApp — +261 34 185 47 16</a>
+      </p>
+      <p class="contact-autres">
+        Aussi sur <a href="https://github.com/HoussenMoshine" target="_blank" rel="noopener">GitHub</a>
+        et <a href="https://www.youtube.com/@HoussenMoshinaly" target="_blank" rel="noopener">YouTube</a>.
+      </p>
+    </div>
+  </section>
+
 </main>
 
 <footer>
-  <p>GitHub : <a href="https://github.com/HoussenMoshine">github.com/HoussenMoshine</a></p>
+  <p>© Houssen Moshine — Madagascar. Code source de mes projets librement consultable sur
+     <a href="https://github.com/HoussenMoshine" target="_blank" rel="noopener">GitHub</a>.</p>
 </footer>
 
 </body>

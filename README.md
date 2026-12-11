@@ -3,15 +3,25 @@
 Site utilisateur GitHub Pages du compte **HoussenMoshine** :
 https://houssenmoshine.github.io/
 
-Page centrale (hub) qui présente et relie les projets de développement.
+Portfolio / page vitrine centralisée des projets de développement de
+Houssen Moshine : projet principal mis en avant (CyberPlume), tous les
+dépôts personnels du compte, sites associés (Multipolaris, Rêve en Islam),
+chaîne YouTube, page de soutien et contact WhatsApp.
+
 Chaque projet garde son propre dépôt ; quand un projet est publié sur
 GitHub Pages, il est servi à `https://houssenmoshine.github.io/<nom-du-projet>/`
-et relié depuis la page d'accueil (`index.html`).
+et relié depuis cette page.
 
-## Ajouter un projet à la page d'accueil
+## Structure
 
-Dans `index.html`, copier un bloc `<article class="carte">` (un modèle
-commenté est en place dans la section « Projets web ») :
+- `index.html` — la page (HTML sémantique, aucun JavaScript requis)
+- `styles.css` — styles sobres, clair/sombre selon le système, responsive
+- `images/houssen-portrait-pro.jpeg` — photo de profil affichée en en-tête
+
+## Ajouter ou modifier un projet sur la page
+
+Dans `index.html`, copier un bloc `<article class="carte">` dans la grille
+« Tous mes projets » :
 
 - projet publié en site de projet → lien relatif `/<nom-du-projet>/` ;
 - projet sans page web → lien vers `https://github.com/HoussenMoshine/<dépôt>`.
@@ -19,11 +29,10 @@ commenté est en place dans la section « Projets web ») :
 ## Déploiement
 
 Publication classique GitHub Pages depuis la racine du dépôt (branche
-`main`) : aucun build, un seul fichier `index.html`, aucun asset externe.
+`main`) : aucun build, aucun asset externe.
 
 ## État
 
-- 11/12/2026 : création du dossier local, de la page d'accueil, du dépôt
-  distant `HoussenMoshine/houssenmoshine.github.io` (créé manuellement sur
-  github.com) et premier `git push`. Site en ligne sur
-  https://houssenmoshine.github.io/ (vérifié le même jour).
+- 11/12/2026 : création du dépôt et du site ; puis refonte en portfolio
+  complet (photo de profil, CyberPlume en projet principal, l'ensemble des
+  dépôts personnels, YouTube, soutien, WhatsApp).
