@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Houssen Moshine — projets</title>
+<meta name="description" content="Page centrale des projets de développement et expérimentations de Houssen Moshine.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.55; margin: 0 auto; max-width: 52rem;
+    padding: 2.5rem 1.25rem 3rem;
+  }
+  h1 { font-size: 1.9rem; margin: 0 0 .35rem; }
+  .intro { opacity: .8; margin: 0 0 2rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .8rem; }
+  .grille { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+  .carte {
+    border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+    border-radius: .6rem; padding: 1rem 1.1rem;
+  }
+  .carte h3 { margin: 0 0 .4rem; font-size: 1.02rem; }
+  .carte p { margin: 0 0 .7rem; font-size: .92rem; opacity: .85; }
+  .carte a { font-size: .92rem; }
+  .badge {
+    display: inline-block; font-size: .72rem; font-weight: 600;
+    border: 1px solid currentColor; border-radius: 1rem; padding: .05rem .55rem;
+    vertical-align: middle; opacity: .75;
+  }
+  footer { margin-top: 3rem; font-size: .88rem; opacity: .7; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Houssen Moshine</h1>
+  <p class="intro">Projets de développement et expérimentations — ingénieur francophone basé à Madagascar.</p>
+</header>
+
+<main>
+  <h2>Projets web</h2>
+  <div class="grille">
+
+    <!--
+      AJOUTER UN PROJET : copier un bloc .carte ci-dessous et adapter.
+      - Projet publié sur GitHub Pages (site de projet) : lien relatif vers /<nom-du-depot>/
+      - Projet sans page web : lien vers https://github.com/HoussenMoshine/<nom-du-depot>
+    -->
+
+    <article class="carte">
+      <h3>CanIRunLLM <span class="badge">en planification</span></h3>
+      <p>Page web qui détecte la configuration du PC du visiteur et affiche les IA
+         locales compatibles avec sa machine.</p>
+      <!-- Quand le site de projet sera publié, remplacer ce texte par :
+           <a href="/canirun-llm/">Ouvrir l'outil</a> -->
+      <p>Bientôt disponible ici.</p>
+    </article>
+
+  </div>
+
+  <h2>Autres projets (code source)</h2>
+  <div class="grille">
+    <article class="carte">
+      <h3>CyberPlume</h3>
+      <p>Assistant d'écriture local et mono-utilisateur, assisté par des modèles d'IA configurables.</p>
+      <a href="https://github.com/HoussenMoshine/cyberplume">Voir le dépôt</a>
+    </article>
+
+    <article class="carte">
+      <h3>Promptux</h3>
+      <p>Prompteur léger pour l'enregistrement vidéo.</p>
+      <a href="https://github.com/HoussenMoshine/promptux">Voir le dépôt</a>
+    </article>
+
+    <article class="carte">
+      <h3>kdesub-to-titles</h3>
+      <p>Convertit un fichier de sous-titres SRT en clips de titres animés Kdenlive synchronisés.</p>
+      <a href="https://github.com/HoussenMoshine/kdesub-to-titles">Voir le dépôt</a>
+    </article>
+
+    <article class="carte">
+      <h3>suppression-silences</h3>
+      <p>Coupe automatiquement les silences d'une vidéo, sans désynchroniser le son.</p>
+      <a href="https://github.com/HoussenMoshine/suppression-silences">Voir le dépôt</a>
+    </article>
+
+    <article class="carte">
+      <h3>projets-youtube</h3>
+      <p>Code source et ressources des projets de la chaîne YouTube Houssen Moshinaly.</p>
+      <a href="https://github.com/HoussenMoshine/projets-youtube">Voir le dépôt</a>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p>GitHub : <a href="https://github.com/HoussenMoshine">github.com/HoussenMoshine</a></p>
+</footer>
+
+</body>
+</html>
