@@ -38,3 +38,6 @@ Publication classique GitHub Pages depuis la racine du dépôt (branche
 - 11/12/2026 : création du dépôt et du site ; puis refonte en portfolio
   complet (photo de profil, CyberPlume en projet principal, l'ensemble des
   dépôts personnels, YouTube, soutien, WhatsApp).
+- 13/12/2026 : MatosLocal publié sur GitHub Pages et relié depuis la grille
+  (lien relatif vers le site) ; ajout du dépôt `jeux` (trois jeux
+  Python/pygame pour Linux).
