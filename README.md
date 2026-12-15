@@ -41,3 +41,6 @@ Publication classique GitHub Pages depuis la racine du dépôt (branche
 - 13/12/2026 : MatosLocal publié sur GitHub Pages et relié depuis la grille
   (lien relatif vers le site) ; ajout du dépôt `jeux` (trois jeux
   Python/pygame pour Linux).
+- 15/12/2026 : ajout de `on-vous-rappelle`, le quatrième jeu (plateformer),
+  désormais dans son propre dépôt ; carte mise en avant en tête de la grille
+  avec une capture d'écran (`images/on-vous-rappelle.png`).
