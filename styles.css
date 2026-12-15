@@ -205,9 +205,20 @@ h2 { font-size: 1.7rem; margin: 0 0 1.2rem; line-height: 1.2; }
 .carte-large > div > a { font-weight: 650; text-decoration: none; }
 .carte-large > div > a:hover { text-decoration: underline; }
 
+/* Deux actions côte à côte dans une carte (boutons) */
+.actions-projet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .2rem 0 .2rem;
+}
+.actions-projet .btn { font-size: .9rem; }
+
 @media (max-width: 44rem) {
   .carte-large { grid-template-columns: 1fr; }
   .carte-large .carte-vignette { height: auto; aspect-ratio: 16 / 9; }
+  .actions-projet { flex-direction: column; }
+  .actions-projet .btn { text-align: center; }
 }
 
 .carte-bientot { border-style: dashed; }
