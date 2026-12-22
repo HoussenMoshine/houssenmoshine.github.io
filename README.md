@@ -44,3 +44,6 @@ Publication classique GitHub Pages depuis la racine du dépôt (branche
 - 15/12/2026 : ajout de `on-vous-rappelle`, le quatrième jeu (plateformer),
   désormais dans son propre dépôt ; carte mise en avant en tête de la grille
   avec une capture d'écran (`images/on-vous-rappelle.png`).
+- 22/12/2026 : ajout de `gargote-doree` (incrémental actif de cuisine) dans
+  son dépôt dédié, en carte mise en avant avec une capture d'écran
+  (`images/gargote-doree.png`). Le badge « Nouveau » passe sur ce jeu.
